@@ -1,0 +1,23 @@
+HiLABDeflector (Small Methods 2025, doi:10.1002/smtd.202500975)
+  fused silica / TiO2(t1) / SiO2(t2) / air, CO-PATTERNED
+  lam=[470, 550, 660] nm  m=[7, 6, 5]  Lx=5000 nm  Ly=700 nm (fixed)
+  angles=[41.15, 41.3, 41.3] deg, spread=0.152 deg
+  grid 256x128  truncation=[32, 29, 24]
+  t1 in (150.0, 300.0) nm, t2 in (100.0, 450.0) nm
+  TARGET to reproduce: FoM 0.247 (eff 24.0/24.7/25.2 % B/G/R)
+stack=paper  truncation x[32, 29, 24] y4  grid 256x128
+[ 1/14] soft=0.2363 binary=0.1805 eff=[20.8, 18.0, 23.5]% Ly=752 t1=205 t2=168 fill=0.54 (3 min)
+[ 2/14] soft=0.1900 binary=0.1546 eff=[15.5, 18.8, 19.5]% Ly=791 t1=198 t2=372 fill=0.45 (6 min)
+[ 3/14] soft=0.2893 binary=0.2049 eff=[20.5, 28.0, 28.4]% Ly=762 t1=229 t2=378 fill=0.49 (8 min)
+[ 4/14] soft=0.2048 binary=0.1837 eff=[18.4, 24.8, 19.3]% Ly=730 t1=150 t2=301 fill=0.47 (11 min)
+[ 5/14] soft=0.3026 binary=0.2395 eff=[24.0, 27.0, 27.4]% Ly=745 t1=214 t2=223 fill=0.50 (14 min)
+[ 6/14] soft=0.2046 binary=0.1800 eff=[21.0, 18.0, 19.7]% Ly=628 t1=164 t2=240 fill=0.29 (17 min)
+[ 7/14] soft=0.2572 binary=0.2070 eff=[20.7, 24.5, 25.1]% Ly=729 t1=211 t2=314 fill=0.46 (20 min)
+[ 8/14] soft=0.2933 binary=0.2076 eff=[20.8, 23.0, 31.6]% Ly=768 t1=242 t2=330 fill=0.51 (22 min)
+[ 9/14] soft=0.2442 binary=0.2140 eff=[22.5, 21.4, 25.0]% Ly=783 t1=237 t2=361 fill=0.46 (25 min)
+[10/14] soft=0.3165 binary=0.2458 eff=[24.6, 32.3, 30.7]% Ly=733 t1=237 t2=316 fill=0.44 (28 min)
+[11/14] soft=0.2861 binary=0.2584 eff=[25.8, 26.8, 27.1]% Ly=810 t1=192 t2=271 fill=0.44 (31 min)
+[12/14] soft=0.3016 binary=0.2271 eff=[22.7, 27.3, 31.7]% Ly=821 t1=208 t2=410 fill=0.47 (34 min)
+[13/14] soft=0.1526 binary=0.1101 eff=[11.8, 11.0, 14.4]% Ly=774 t1=221 t2=297 fill=0.28 (36 min)
+[14/14] soft=0.2565 binary=0.2323 eff=[23.2, 26.1, 26.2]% Ly=751 t1=194 t2=329 fill=0.54 (39 min)
+STAGE1_DONE 14 runs, 1050 simulations (one = three colours, forward + adjoint); binary FoM 0.2033 +/- 0.0380, best 0.2584 (run 10)

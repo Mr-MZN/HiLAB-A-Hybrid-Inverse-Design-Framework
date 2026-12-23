@@ -16,15 +16,30 @@ Official code repository for the paper:
 HiLAB is a hybrid inverse-design framework for nanophotonic devices that combines:
 
 1. **Early-terminated Topological Optimization (TO)** — generates a diverse library of freeform device candidates at reduced simulation cost
-2. **Vision Transformer VAE (ViT-VAE)** — compresses the structural library into a compact 16-dimensional latent space
+2. **Vision Transformer VAE (ViT-VAE)** — compresses the structural library into a compact 8-dimensional latent space
 3. **Bayesian Optimization (BO)** — co-optimizes device geometry and hyperparameters within the latent space
 
 This pipeline achieves an **order-of-magnitude reduction** in full electromagnetic simulations, demonstrated on an achromatic beam deflector with balanced ~25% diffraction efficiencies at 470 nm, 550 nm, and 660 nm.
 
 ```
 Early-Stopped TO Library  →  ViT-VAE Latent Space  →  Bayesian Search  →  Optimized Device
-     (diverse structures)         (z ∈ ℝ¹⁶)            (z + hyperparams)
+     (diverse structures)         (z ∈ ℝ⁸)             (z + hyperparams)
 ```
+
+---
+
+## Why not topology optimization alone?
+
+![Five TO runs from random starts](sample_figs_demo/TO_local_optima.gif)
+
+Topology optimization follows the gradient of a strongly non-convex objective, so where a run ends depends on where it
+starts. In the animation above, the same optimizer is started from five random patterns on a two-color (green and red)
+version of the deflector, and it ends in five different designs whose worst-color efficiencies range from 6 % to 59 %.
+Two of the runs also lose much of their efficiency when the pattern is pushed toward a binary, fabricable design. Each
+run is a local optimum, and no single run tells how good the best reachable device is, so the usual remedy is to repeat
+TO many times and keep the best run, which costs thousands of simulations. HiLAB uses the same simulations differently:
+a small set of short TO runs becomes a library, the ViT-VAE turns it into a smooth latent space, and the search moves
+across that space between the local optima in place of restarting from scratch.
 
 ---
 
@@ -52,10 +67,32 @@ Early-Stopped TO Library  →  ViT-VAE Latent Space  →  Bayesian Search  →  
 
 ---
 
+## Benchmark against topology optimization (RCWA)
+
+The folder [`rcwa_benchmark/`](rcwa_benchmark/) holds a complete, repeatable benchmark of HiLAB against conventional
+topology optimization on the three-color deflector, simulated with RCWA. It contains the
+code of every stage, the stored results of the reference run, and scripts to check and repeat them.
+
+| Comparison | HiLAB (simulations) | TO (simulations) | Gain |
+|---|---|---|---|
+| HiLAB vs TO, 70 runs × 200 iterations | 0.343 (1,511) | 0.266 (14,000) | +29.0 % |
+| HiLAB vs TO, 70 runs × 75 iterations | 0.343 (1,511) | 0.252 (5,250) | +36.2 % |
+| HiLAB vs TO followed by HiLAB's fine-tune stage | 0.343 (1,511) | 0.294 (5,347) | +16.6 % |
+
+![FoM against simulations](rcwa_benchmark/figures/fom_vs_simulations.png)
+
+HiLAB reaches a higher figure of merit (the lowest of the three diffraction efficiencies) with about one ninth of the
+simulations of 70 TO runs. The TO curves show the best, the mean (with one standard deviation) and the worst of the runs
+as the budget grows.
+
+See [`rcwa_benchmark/README.md`](rcwa_benchmark/README.md) for the method, the setup and how to repeat the runs.
+
+---
+
 ## Installation
 
 ```bash
-git clone https://github.com/mr-marzban/HiLAB-A-Hybrid-Inverse-Design-Framework.git
+git clone https://github.com/Mr-MZN/HiLAB-A-Hybrid-Inverse-Design-Framework.git
 cd HiLAB-A-Hybrid-Inverse-Design-Framework
 pip install -r requirements.txt
 ```
@@ -69,7 +106,7 @@ pip install -r requirements.txt
 ```python
 from src.model import ViTVAE, VAELoss
 
-model = ViTVAE(latent_dim=16)
+model = ViTVAE(latent_dim=8)
 model.unfreeze_last_k_vit_blocks(k=2)   # fine-tune last 2 ViT blocks
 ```
 
@@ -113,7 +150,7 @@ results, curves = sweep_thaw_depths_with_loaders(
     train_loader, val_loader,
     thaw_depths=[0, 1, 2, 4, 6, 12],
     epochs_per_setting=5,
-    latent_dim=16,
+    latent_dim=8,
     recon_type="mse",
     kl_weight=1e-3,
     lr=1e-4,
@@ -151,5 +188,5 @@ MIT — see [LICENSE](LICENSE) for details.
 ## Contact
 
 - **Author**: Reza Marzban
-- **GitHub**: [@mr-marzban](https://github.com/mr-marzban)
+- **GitHub**: [@Mr-MZN](https://github.com/Mr-MZN)
 - **Paper**: [https://doi.org/10.1002/smtd.202500975](https://doi.org/10.1002/smtd.202500975)

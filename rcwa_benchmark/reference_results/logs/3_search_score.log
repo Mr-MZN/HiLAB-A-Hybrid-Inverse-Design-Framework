@@ -1,0 +1,11 @@
+hilab_v2 #350: search 0.2427 -> 128 orders 0.2408  [24.1, 24.2, 24.2]%  Ly=846 t1=171 t2=305
+hilab_v2 #338: search 0.2416 -> 128 orders 0.2403  [24.0, 24.5, 24.3]%  Ly=846 t1=171 t2=305
+hilab_v2 #331: search 0.2415 -> 128 orders 0.2387  [24.0, 24.3, 23.9]%  Ly=842 t1=172 t2=297
+hilab_v2 #317: search 0.2410 -> 128 orders 0.2385  [23.8, 24.1, 24.1]%  Ly=842 t1=172 t2=290
+hilab_v2 #261: search 0.2409 -> 128 orders 0.2381  [24.1, 24.3, 23.8]%  Ly=842 t1=172 t2=290
+hilab_v2 #348: search 0.2406 -> 128 orders 0.2406  [24.1, 24.1, 24.1]%  Ly=846 t1=169 t2=305
+hilab_v2 #274: search 0.2406 -> 128 orders 0.2389  [23.9, 24.1, 24.3]%  Ly=842 t1=172 t2=290
+hilab_v2 #252: search 0.2401 -> 128 orders 0.2371  [24.2, 24.9, 23.7]%  Ly=842 t1=172 t2=306
+hilab_v2 #255: search 0.2399 -> 128 orders 0.2379  [23.8, 25.1, 23.9]%  Ly=842 t1=174 t2=305
+hilab_v2 #329: search 0.2399 -> 128 orders 0.2370  [23.8, 24.5, 23.7]%  Ly=839 t1=173 t2=290
+STAGE7_DONE HiLAB v2 best at 128 orders 0.2408 [24.1, 24.2, 24.2]% (Ly 846, t1 171, t2 305); 75-iteration TO best at 128 orders 0.2334

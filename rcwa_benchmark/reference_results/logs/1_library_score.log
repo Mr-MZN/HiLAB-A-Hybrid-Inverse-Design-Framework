@@ -1,0 +1,15 @@
+  library  0: search 0.1805 -> 128 orders 0.1818
+  library  1: search 0.1546 -> 128 orders 0.1418
+  library  2: search 0.2049 -> 128 orders 0.1825
+  library  3: search 0.1837 -> 128 orders 0.1709
+  library  4: search 0.2395 -> 128 orders 0.1947
+  library  5: search 0.1800 -> 128 orders 0.1764
+  library  6: search 0.2070 -> 128 orders 0.1943
+  library  7: search 0.2076 -> 128 orders 0.1294
+  library  8: search 0.2140 -> 128 orders 0.2023
+  library  9: search 0.2458 -> 128 orders 0.1573
+  library 10: search 0.2584 -> 128 orders 0.1979
+  library 11: search 0.2271 -> 128 orders 0.1740
+  library 12: search 0.1101 -> 128 orders 0.0960
+  library 13: search 0.2323 -> 128 orders 0.1822
+STAGE9_DONE library paper_lib75_s200 at 128 orders: best 0.2023 (run 8), mean 0.1701

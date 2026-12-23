@@ -1,0 +1,66 @@
+[bo2] search level 96up, post-processing sigma 1.0 threshold 0.5
+  init  1/14 FoM=0.1776 (library, search level of version 1: 0.1805) eff=[17.8, 18.2, 23.1]%
+  init  2/14 FoM=0.1405 (library, search level of version 1: 0.1546) eff=[14.1, 15.3, 19.0]%
+  init  3/14 FoM=0.1552 (library, search level of version 1: 0.2049) eff=[15.5, 22.0, 21.3]%
+  init  4/14 FoM=0.1367 (library, search level of version 1: 0.1837) eff=[13.7, 23.8, 18.7]%
+  init  5/14 FoM=0.1993 (library, search level of version 1: 0.2395) eff=[19.9, 30.6, 21.9]%
+  init  6/14 FoM=0.1746 (library, search level of version 1: 0.1800) eff=[19.0, 17.5, 18.5]%
+  init  7/14 FoM=0.1806 (library, search level of version 1: 0.2070) eff=[18.1, 26.2, 23.3]%
+  init  8/14 FoM=0.1184 (library, search level of version 1: 0.2076) eff=[11.8, 21.4, 28.5]%
+  init  9/14 FoM=0.1649 (library, search level of version 1: 0.2140) eff=[16.5, 19.6, 23.8]%
+  init 10/14 FoM=0.1675 (library, search level of version 1: 0.2458) eff=[16.7, 26.7, 26.4]%
+  init 11/14 FoM=0.2023 (library, search level of version 1: 0.2584) eff=[20.3, 25.6, 20.2]%
+  init 12/14 FoM=0.1526 (library, search level of version 1: 0.2271) eff=[15.3, 26.5, 28.9]%
+  init 13/14 FoM=0.0930 (library, search level of version 1: 0.1101) eff=[9.3, 11.0, 13.5]%
+  init 14/14 FoM=0.1803 (library, search level of version 1: 0.2323) eff=[18.0, 22.5, 22.4]%
+  bo  10/350 FoM=0.1601 best=0.2023 eff=[19.6, 18.7, 16.0]% Ly=810 t1=169 t2=272 side=0.20 picks={'trust': 7, 'phys': 1, 'interp': 2} (8 min)
+  bo  20/350 FoM=0.0826 best=0.2023 eff=[14.1, 8.3, 21.7]% Ly=733 t1=212 t2=415 side=0.10 picks={'trust': 12, 'phys': 5, 'interp': 3} (11 min)
+  bo  30/350 FoM=0.1780 best=0.2023 eff=[20.4, 17.8, 20.7]% Ly=734 t1=190 t2=416 side=0.05 picks={'trust': 15, 'phys': 9, 'interp': 6} (14 min)
+  bo  38/350 FoM=0.2076 best=0.2076 eff=[22.4, 20.8, 20.9]% Ly=855 t1=172 t2=233 side=0.05 picks={'trust': 16, 'phys': 12, 'interp': 10} (17 min)
+  bo  40/350 FoM=0.0812 best=0.2076 eff=[8.1, 14.3, 8.6]% Ly=849 t1=170 t2=119 side=0.05 picks={'trust': 16, 'phys': 13, 'interp': 11} (18 min)
+  bo  50/350 FoM=0.0608 best=0.2076 eff=[6.1, 12.8, 21.5]% Ly=855 t1=172 t2=233 side=0.80 picks={'trust': 18, 'phys': 18, 'interp': 14} (21 min)
+  bo  60/350 FoM=0.1731 best=0.2076 eff=[17.3, 19.8, 17.4]% Ly=780 t1=186 t2=233 side=0.40 picks={'trust': 26, 'phys': 18, 'interp': 16} (24 min)
+  bo  70/350 FoM=0.2126 best=0.2126 eff=[23.8, 21.3, 22.1]% Ly=842 t1=174 t2=258 side=0.20 picks={'trust': 31, 'phys': 19, 'interp': 20} (28 min)
+  bo  71/350 FoM=0.2230 best=0.2230 eff=[24.0, 23.1, 22.3]% Ly=842 t1=179 t2=260 side=0.20 picks={'trust': 32, 'phys': 19, 'interp': 20} (28 min)
+  bo  80/350 FoM=0.0783 best=0.2230 eff=[17.3, 17.2, 7.8]% Ly=586 t1=151 t2=137 side=0.20 picks={'trust': 38, 'phys': 20, 'interp': 22} (31 min)
+  bo  90/350 FoM=0.1113 best=0.2230 eff=[11.1, 17.9, 16.8]% Ly=410 t1=211 t2=370 side=0.10 picks={'trust': 39, 'phys': 23, 'interp': 28} (34 min)
+  bo 100/350 FoM=0.1208 best=0.2230 eff=[12.1, 18.3, 20.4]% Ly=566 t1=172 t2=406 side=0.05 picks={'trust': 39, 'phys': 23, 'interp': 38} (38 min)
+  bo 101/350 FoM=0.2267 best=0.2267 eff=[23.8, 23.2, 22.7]% Ly=842 t1=179 t2=256 side=0.05 picks={'trust': 40, 'phys': 23, 'interp': 38} (39 min)
+  bo 110/350 FoM=0.2234 best=0.2267 eff=[23.2, 22.9, 22.3]% Ly=839 t1=181 t2=250 side=0.05 picks={'trust': 41, 'phys': 25, 'interp': 44} (42 min)
+  bo 120/350 FoM=0.1967 best=0.2267 eff=[19.7, 20.9, 22.1]% Ly=842 t1=179 t2=256 side=0.80 picks={'trust': 51, 'phys': 25, 'interp': 44} (46 min)
+  bo 130/350 FoM=0.0935 best=0.2267 eff=[9.3, 21.4, 19.5]% Ly=403 t1=292 t2=106 side=0.40 picks={'trust': 58, 'phys': 26, 'interp': 46} (50 min)
+  bo 138/350 FoM=0.2272 best=0.2272 eff=[23.2, 23.0, 22.7]% Ly=838 t1=179 t2=256 side=0.20 picks={'trust': 63, 'phys': 26, 'interp': 49} (53 min)
+  bo 140/350 FoM=0.1256 best=0.2272 eff=[12.6, 26.1, 19.8]% Ly=538 t1=210 t2=110 side=0.20 picks={'trust': 63, 'phys': 27, 'interp': 50} (54 min)
+  bo 150/350 FoM=0.2251 best=0.2272 eff=[22.5, 23.4, 22.7]% Ly=838 t1=180 t2=256 side=0.10 picks={'trust': 71, 'phys': 29, 'interp': 50} (59 min)
+  bo 153/350 FoM=0.2277 best=0.2277 eff=[22.8, 23.1, 23.0]% Ly=838 t1=179 t2=257 side=0.10 picks={'trust': 73, 'phys': 30, 'interp': 50} (60 min)
+  bo 160/350 FoM=0.1082 best=0.2277 eff=[15.4, 17.2, 10.8]% Ly=935 t1=151 t2=195 side=0.10 picks={'trust': 77, 'phys': 32, 'interp': 51} (63 min)
+  bo 170/350 FoM=0.2238 best=0.2277 eff=[22.6, 23.1, 22.4]% Ly=844 t1=178 t2=253 side=0.05 picks={'trust': 84, 'phys': 35, 'interp': 51} (67 min)
+  bo 180/350 FoM=0.2177 best=0.2277 eff=[21.8, 23.5, 23.0]% Ly=838 t1=179 t2=248 side=0.80 picks={'trust': 93, 'phys': 36, 'interp': 51} (71 min)
+  bo 184/350 FoM=0.2310 best=0.2310 eff=[24.3, 25.2, 23.1]% Ly=838 t1=179 t2=306 side=0.40 picks={'trust': 97, 'phys': 36, 'interp': 51} (73 min)
+  bo 190/350 FoM=0.2245 best=0.2310 eff=[22.5, 23.7, 23.2]% Ly=838 t1=179 t2=268 side=0.40 picks={'trust': 103, 'phys': 36, 'interp': 51} (75 min)
+  bo 200/350 FoM=0.2322 best=0.2322 eff=[24.4, 24.9, 23.2]% Ly=838 t1=179 t2=306 side=0.20 picks={'trust': 112, 'phys': 36, 'interp': 52} (80 min)
+  bo 204/350 FoM=0.2348 best=0.2348 eff=[23.5, 25.2, 23.6]% Ly=838 t1=175 t2=297 side=0.20 picks={'trust': 116, 'phys': 36, 'interp': 52} (82 min)
+  bo 210/350 FoM=0.2327 best=0.2348 eff=[23.6, 23.3, 24.1]% Ly=847 t1=170 t2=284 side=0.20 picks={'trust': 122, 'phys': 36, 'interp': 52} (84 min)
+  bo 211/350 FoM=0.2367 best=0.2367 eff=[23.8, 25.2, 23.7]% Ly=838 t1=175 t2=297 side=0.20 picks={'trust': 123, 'phys': 36, 'interp': 52} (84 min)
+  bo 220/350 FoM=0.1397 best=0.2367 eff=[14.0, 14.4, 18.8]% Ly=496 t1=248 t2=436 side=0.20 picks={'trust': 130, 'phys': 36, 'interp': 54} (88 min)
+  bo 229/350 FoM=0.2383 best=0.2383 eff=[24.1, 24.6, 23.8]% Ly=838 t1=174 t2=293 side=0.10 picks={'trust': 136, 'phys': 38, 'interp': 55} (92 min)
+  bo 230/350 FoM=0.2358 best=0.2383 eff=[23.7, 25.0, 23.6]% Ly=838 t1=174 t2=293 side=0.10 picks={'trust': 137, 'phys': 38, 'interp': 55} (93 min)
+  bo 236/350 FoM=0.2390 best=0.2390 eff=[24.5, 24.7, 23.9]% Ly=842 t1=172 t2=306 side=0.10 picks={'trust': 140, 'phys': 41, 'interp': 55} (95 min)
+  bo 239/350 FoM=0.2401 best=0.2401 eff=[24.3, 24.9, 24.0]% Ly=842 t1=172 t2=306 side=0.10 picks={'trust': 143, 'phys': 41, 'interp': 55} (97 min)
+  bo 240/350 FoM=0.1443 best=0.2401 eff=[14.4, 21.9, 14.9]% Ly=481 t1=191 t2=270 side=0.10 picks={'trust': 143, 'phys': 42, 'interp': 55} (97 min)
+  bo 248/350 FoM=0.2409 best=0.2409 eff=[24.3, 24.3, 24.1]% Ly=842 t1=172 t2=290 side=0.10 picks={'trust': 149, 'phys': 44, 'interp': 55} (101 min)
+  bo 250/350 FoM=0.2370 best=0.2409 eff=[23.7, 23.9, 24.3]% Ly=842 t1=175 t2=276 side=0.10 picks={'trust': 151, 'phys': 44, 'interp': 55} (102 min)
+  bo 260/350 FoM=0.2285 best=0.2409 eff=[23.9, 23.8, 22.9]% Ly=838 t1=172 t2=282 side=0.05 picks={'trust': 159, 'phys': 45, 'interp': 56} (108 min)
+  bo 270/350 FoM=0.2397 best=0.2409 eff=[24.1, 24.3, 24.0]% Ly=842 t1=172 t2=290 side=0.80 picks={'trust': 166, 'phys': 48, 'interp': 56} (113 min)
+  bo 280/350 FoM=0.2359 best=0.2409 eff=[23.7, 23.6, 24.7]% Ly=842 t1=172 t2=290 side=0.40 picks={'trust': 173, 'phys': 49, 'interp': 58} (119 min)
+  bo 290/350 FoM=0.1466 best=0.2409 eff=[17.5, 14.7, 15.0]% Ly=404 t1=195 t2=160 side=0.20 picks={'trust': 182, 'phys': 49, 'interp': 59} (124 min)
+  bo 300/350 FoM=0.1259 best=0.2409 eff=[12.6, 23.2, 17.8]% Ly=512 t1=176 t2=346 side=0.10 picks={'trust': 188, 'phys': 50, 'interp': 62} (129 min)
+  bo 310/350 FoM=0.2382 best=0.2410 eff=[23.8, 24.4, 24.5]% Ly=842 t1=173 t2=290 side=0.05 picks={'trust': 194, 'phys': 52, 'interp': 64} (135 min)
+  bo 318/350 FoM=0.2415 best=0.2415 eff=[24.2, 24.3, 24.2]% Ly=842 t1=172 t2=297 side=0.05 picks={'trust': 199, 'phys': 53, 'interp': 66} (139 min)
+  bo 320/350 FoM=0.1035 best=0.2415 eff=[10.3, 23.9, 19.4]% Ly=872 t1=175 t2=303 side=0.05 picks={'trust': 199, 'phys': 53, 'interp': 68} (140 min)
+  bo 325/350 FoM=0.2416 best=0.2416 eff=[24.2, 24.4, 24.5]% Ly=846 t1=171 t2=305 side=0.05 picks={'trust': 200, 'phys': 54, 'interp': 71} (143 min)
+  bo 330/350 FoM=0.2371 best=0.2416 eff=[24.6, 24.5, 23.7]% Ly=843 t1=171 t2=299 side=0.05 picks={'trust': 202, 'phys': 56, 'interp': 72} (146 min)
+  bo 337/350 FoM=0.2427 best=0.2427 eff=[24.3, 24.3, 24.4]% Ly=846 t1=171 t2=305 side=0.80 picks={'trust': 206, 'phys': 56, 'interp': 75} (150 min)
+  bo 340/350 FoM=0.1098 best=0.2427 eff=[11.0, 11.4, 19.8]% Ly=1000 t1=171 t2=430 side=0.80 picks={'trust': 209, 'phys': 56, 'interp': 75} (152 min)
+  bo 350/350 FoM=0.2348 best=0.2427 eff=[23.5, 24.1, 24.3]% Ly=846 t1=171 t2=305 side=0.40 picks={'trust': 218, 'phys': 57, 'interp': 75} (158 min)
+STAGE3V2_DONE best FoM 0.2427 at level 96up eff [24.3, 24.3, 24.4]% (470/550/660) Ly=846 t1=171 t2=305; decoded library best 0.2023, mean 0.1603

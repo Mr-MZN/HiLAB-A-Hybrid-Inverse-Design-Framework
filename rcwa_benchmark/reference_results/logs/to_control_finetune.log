@@ -1,0 +1,22 @@
+[polish] start to: FoM 0.2521 at 128 orders, Ly 912, t1 216, t2 220; level 96up
+[polish] start at 96up: binary 0.2511 [25.1, 26.3, 26.8]%; after filter+projection 0.2501 (the cost of the TO filter on this design)
+  it   5 soft 0.2849 binary 0.2736 [27.7, 27.4, 27.6]% alpha 8.6 t1 217 t2 211 best 0.2736 (it 5) sims 8 (2.2 min)
+  it  10 soft 0.3039 binary 0.2736 [28.9, 28.7, 27.4]% alpha 9.5 t1 216 t2 212 best 0.2736 (it 10) sims 14 (4.3 min)
+  it  15 soft 0.3163 binary 0.2827 [28.3, 29.9, 28.4]% alpha 10.4 t1 216 t2 216 best 0.2827 (it 15) sims 20 (6.5 min)
+  it  20 soft 0.3278 binary 0.2830 [28.3, 30.3, 29.4]% alpha 11.4 t1 218 t2 211 best 0.2830 (it 20) sims 26 (8.7 min)
+  it  25 soft 0.3382 binary 0.2789 [28.9, 33.1, 27.9]% alpha 12.5 t1 220 t2 203 best 0.2830 (it 20) sims 32 (10.8 min)
+  it  30 soft 0.3416 binary 0.2973 [29.7, 33.1, 30.5]% alpha 13.8 t1 221 t2 197 best 0.2973 (it 30) sims 38 (13.0 min)
+  it  35 soft 0.3503 binary 0.2798 [30.7, 32.0, 28.0]% alpha 15.1 t1 222 t2 196 best 0.2973 (it 30) sims 44 (15.1 min)
+  it  40 soft 0.2234 binary 0.2066 [20.7, 26.3, 25.0]% alpha 16.6 t1 217 t2 187 best 0.2973 (it 30) sims 50 (17.3 min)
+  it  45 soft 0.2087 binary 0.1848 [18.5, 20.2, 23.7]% alpha 18.2 t1 213 t2 174 best 0.2973 (it 30) sims 56 (19.5 min)
+  it  50 soft 0.1864 binary 0.1676 [16.8, 19.7, 24.0]% alpha 20.0 t1 209 t2 168 best 0.2973 (it 30) sims 62 (21.7 min)
+  it  55 soft 0.1919 binary 0.1800 [18.0, 19.1, 24.1]% alpha 22.0 t1 206 t2 169 best 0.2973 (it 30) sims 68 (23.9 min)
+  it  60 soft 0.1992 binary 0.1893 [19.5, 18.9, 23.7]% alpha 24.2 t1 202 t2 172 best 0.2973 (it 30) sims 74 (26.1 min)
+  it  65 soft 0.2086 binary 0.2001 [20.8, 20.0, 23.0]% alpha 26.5 t1 202 t2 179 best 0.2973 (it 30) sims 80 (28.2 min)
+  it  70 soft 0.2164 binary 0.2133 [21.3, 21.5, 22.2]% alpha 29.1 t1 202 t2 186 best 0.2973 (it 30) sims 86 (30.4 min)
+  it  75 soft 0.2218 binary 0.2165 [21.6, 22.1, 22.4]% alpha 32.0 t1 203 t2 188 best 0.2973 (it 30) sims 92 (32.6 min)
+  Ly 896: 0.2374
+  Ly 904: 0.2827
+  Ly 920: 0.2826
+  Ly 928: 0.2619
+STAGE10_DONE to: 0.2521 -> 0.2945 at 128 orders (+0.0424) [29.4, 33.1, 30.5]% Ly 912 t1 221 t2 197, best at iteration 30, 97 simulations

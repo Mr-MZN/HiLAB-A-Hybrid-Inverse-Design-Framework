@@ -52,3 +52,7 @@ Thumbs.db
 .vscode/
 *.swp
 *~
+
+# RCWA benchmark: its figures and reference logs are part of the repository
+!rcwa_benchmark/figures/
+!rcwa_benchmark/reference_results/logs/

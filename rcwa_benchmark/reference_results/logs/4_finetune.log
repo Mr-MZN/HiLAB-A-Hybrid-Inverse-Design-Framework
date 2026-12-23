@@ -1,0 +1,22 @@
+[polish] start hilab: FoM 0.2408 at 128 orders, Ly 846, t1 171, t2 305; level 96up
+[polish] start at 96up: binary 0.2427 [24.3, 24.3, 24.4]%; after filter+projection 0.2371 (the cost of the TO filter on this design)
+  it   5 soft 0.2773 binary 0.2605 [26.1, 26.9, 26.1]% alpha 8.6 t1 173 t2 321 best 0.2605 (it 5) sims 8 (2.0 min)
+  it  10 soft 0.3082 binary 0.2701 [27.0, 27.4, 27.0]% alpha 9.5 t1 174 t2 322 best 0.2701 (it 10) sims 14 (4.1 min)
+  it  15 soft 0.3289 binary 0.2776 [29.3, 28.0, 27.8]% alpha 10.4 t1 176 t2 315 best 0.2776 (it 15) sims 20 (6.1 min)
+  it  20 soft 0.3434 binary 0.2828 [29.3, 30.0, 28.3]% alpha 11.4 t1 179 t2 320 best 0.2828 (it 20) sims 26 (8.2 min)
+  it  25 soft 0.3034 binary 0.2708 [27.1, 30.9, 28.4]% alpha 12.5 t1 178 t2 313 best 0.2828 (it 20) sims 32 (10.2 min)
+  it  30 soft 0.3193 binary 0.2796 [31.4, 33.7, 28.0]% alpha 13.8 t1 173 t2 295 best 0.2828 (it 20) sims 38 (12.3 min)
+  it  35 soft 0.3180 binary 0.2832 [30.6, 34.5, 28.3]% alpha 15.1 t1 171 t2 291 best 0.2832 (it 35) sims 44 (14.3 min)
+  it  40 soft 0.3223 binary 0.2970 [29.8, 32.5, 29.7]% alpha 16.6 t1 171 t2 295 best 0.2970 (it 40) sims 50 (16.4 min)
+  it  45 soft 0.3262 binary 0.2968 [30.2, 33.3, 29.7]% alpha 18.2 t1 171 t2 303 best 0.2970 (it 40) sims 56 (18.4 min)
+  it  50 soft 0.3333 binary 0.3183 [32.2, 34.4, 31.8]% alpha 20.0 t1 172 t2 309 best 0.3183 (it 50) sims 62 (20.5 min)
+  it  55 soft 0.3396 binary 0.3221 [32.9, 34.9, 32.2]% alpha 22.0 t1 173 t2 312 best 0.3221 (it 55) sims 68 (22.5 min)
+  it  60 soft 0.3435 binary 0.3328 [34.7, 34.4, 33.3]% alpha 24.2 t1 173 t2 310 best 0.3328 (it 60) sims 74 (24.6 min)
+  it  65 soft 0.3474 binary 0.3318 [35.5, 34.9, 33.2]% alpha 26.5 t1 173 t2 309 best 0.3328 (it 60) sims 80 (26.6 min)
+  it  70 soft 0.3503 binary 0.3449 [35.3, 34.7, 34.5]% alpha 29.1 t1 174 t2 310 best 0.3449 (it 70) sims 86 (28.7 min)
+  it  75 soft 0.3542 binary 0.3418 [35.2, 36.1, 34.2]% alpha 32.0 t1 175 t2 312 best 0.3449 (it 70) sims 92 (30.7 min)
+  Ly 830: 0.2700
+  Ly 838: 0.3178
+  Ly 854: 0.3002
+  Ly 862: 0.2558
+STAGE10_DONE hilab: 0.2408 -> 0.3434 at 128 orders (+0.1025) [35.3, 34.5, 34.3]% Ly 846 t1 174 t2 310, best at iteration 70, 97 simulations
