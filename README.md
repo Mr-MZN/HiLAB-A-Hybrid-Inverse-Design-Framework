@@ -99,6 +99,22 @@ pip install -r requirements.txt
 
 ---
 
+## Quick check
+
+The fastest way to see the code run is to re-simulate the stored benchmark designs with the RCWA solver. It takes about
+four minutes on a CUDA GPU and needs the extra packages of the benchmark:
+
+```bash
+pip install -r rcwa_benchmark/code/requirements.txt
+cd rcwa_benchmark/code
+python -u verify_reference.py
+```
+
+The script prints `VERIFY_OK` when every figure of merit agrees with the stored value. The unit tests of the model
+utilities need no GPU and run in a few seconds with `python -m pytest` from the repository root.
+
+---
+
 ## Usage
 
 ### 1. Build the model

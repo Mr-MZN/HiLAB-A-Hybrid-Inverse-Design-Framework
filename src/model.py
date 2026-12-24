@@ -12,10 +12,6 @@ import torch.optim as optim
 import matplotlib.pyplot as plt
 from tqdm import tqdm
 from transformers import ViTModel
-from typing import Tuple
-import numpy as np
-import torch
-from torch.utils.data import TensorDataset, DataLoader
 
 # =========================
 #  Utilities
@@ -44,7 +40,7 @@ class ViTVAE(nn.Module):
     """
     ViT encoder (CLS token -> latent) + lightweight ConvTranspose decoder to (3, 128, 256).
     """
-    def __init__(self, latent_dim=16, vit_name='google/vit-base-patch16-224-in21k'):
+    def __init__(self, latent_dim=8, vit_name='google/vit-base-patch16-224-in21k'):
         super().__init__()
         self.resize_for_vit = nn.Upsample(size=(224, 224), mode='bilinear', align_corners=False)
         self.encoder = ViTModel.from_pretrained(vit_name)
@@ -290,7 +286,7 @@ def sweep_thaw_depths_with_loaders(
     val_loader: DataLoader,
     thaw_depths: List[int],
     epochs_per_setting: int = 5,
-    latent_dim: int = 16,
+    latent_dim: int = 8,
     recon_type: str = "mse",
     kl_weight: float = 1e-3,
     lr: float = 1e-4,
@@ -375,37 +371,3 @@ def sweep_thaw_depths_with_loaders(
 
     return results, all_curves
 
-
-# =========================
-#  Example main for your arrays
-# =========================
-if __name__ == "__main__":
-    """
-    Replace the two lines below with your actual arrays, or import them.
-    Expected shapes:
-      train_images: (N, 256, 128, 3)  | test_images: (M, 256, 128, 3)
-      values in [0,1] or set normalize_from_uint8=True
-    """
-
-
-
-    print("Train images shape:", train_images.shape)
-    print("Test images shape :", test_images.shape)
-
-    train_loader, val_loader = make_loaders_from_arrays_flexible(
-    train_images, test_images,
-    batch_size=16,
-    num_workers=4,
-    normalize_from_uint8=False,  # set True if your data is uint8 0..255
-)
-
-    thaw_settings = [0, 1, 2, 4, 6, 12]  # 2 = your current choice
-    results, curves = sweep_thaw_depths_with_loaders(
-        train_loader, val_loader,
-        thaw_depths=thaw_settings,
-        epochs_per_setting=5,
-        latent_dim=16,
-        recon_type="mse",
-        kl_weight=1e-3,
-        lr=1e-4,
-    )
